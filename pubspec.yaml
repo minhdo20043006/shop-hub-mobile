@@ -1,0 +1,32 @@
+name: shop_hub
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  provider: ^6.1.1
+  shared_preferences: ^2.3.0
+  go_router: ^13.1.0
+  fluttertoast: ^8.2.4
+  cached_network_image: ^3.3.1
+  url_launcher: ^6.2.4
+  http: ^1.2.0
+  cupertino_icons: ^1.0.6
+  intl: ^0.18.1
+  pull_to_refresh: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/no_image.png
